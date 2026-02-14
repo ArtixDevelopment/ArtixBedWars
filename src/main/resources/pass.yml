@@ -1,0 +1,41 @@
+# Passe de batalha - gerado/atualizado pelo plugin (exemplo de recompensas)
+# Copie rewards.free e rewards.premium para seu plugins/BedWars/pass.yml
+
+season:
+  id: 1
+  name: "Temporada 1"
+  enabled: true
+
+# Recompensas por nível: comandos executados pelo console. Use %player% para o nick.
+rewards:
+  free:
+    2:
+      - "give %player% IRON_INGOT 16"
+    5:
+      - "give %player% GOLDEN_APPLE 2"
+    10:
+      - "give %player% DIAMOND 1"
+  premium:
+    2:
+      - "give %player% DIAMOND 2"
+    5:
+      - "give %player% EMERALD 1"
+    10:
+      - "give %player% DIAMOND 5"
+
+# Missões (diárias/semanais) - ver documentação
+missions:
+  daily:
+    break_bed:
+      xp: 200
+      goal: 1
+      description: "Quebre 1 cama"
+    kills_5:
+      xp: 150
+      goal: 5
+      description: "Faça 5 kills"
+  weekly:
+    wins_3:
+      xp: 500
+      goal: 3
+      description: "Vença 3 partidas"

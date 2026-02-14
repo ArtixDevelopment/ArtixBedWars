@@ -1,0 +1,29 @@
+name: BedWars
+version: '${project.version}'
+main: dev.artix.bedwars.BedWars
+description: Plugin BedWars estilo Hypixel/MushMC
+
+commands:
+  bedwars:
+    description: Comandos do BedWars
+    usage: /<command> [join|leave|list|start|create]
+  sala:
+    description: Sala privada (criar, entrar por código)
+    usage: /<command> [criar|entrar|sair|iniciar|listar|fechar|codigo]
+  passe:
+    description: Mostra o passe de batalha
+    usage: /<command>
+
+permissions:
+  bedwars.admin:
+    description: Permite usar comandos admin (start, create, setlobby)
+    default: op
+  artix.bedwars.salaprivada:
+    description: Permite usar /sala (criar e entrar em salas privadas)
+    default: false
+  artix.bedwars.passe:
+    description: Permite usar /passe
+    default: true
+  artix.bedwars.pass.premium:
+    description: Dá acesso à trilha premium do passe
+    default: false

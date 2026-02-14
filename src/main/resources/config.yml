@@ -1,0 +1,107 @@
+# BedWars - Configuração principal (estilo Hypixel/MushMC)
+
+# Tempos em segundos
+countdown-start: 15
+countdown-waiting: 60
+game-duration: 1800
+ending-time: 10
+
+# Mínimo e máximo de jogadores por partida
+min-players: 2
+max-players: 16
+
+# Geradores - intervalos em ticks (20 ticks = 1 segundo)
+generator:
+  iron-base-interval: 20
+  iron-max-tier-interval: 10
+  gold-base-interval: 40
+  gold-max-tier-interval: 20
+  emerald-interval: 50
+  diamond-interval: 30
+
+# Respawn
+respawn-time: 5
+
+# Mundo de lobby (onde jogadores vão ao sair)
+lobby-world: world
+lobby-spawn:
+  x: 0
+  y: 64
+  z: 0
+  yaw: 0
+  pitch: 0
+
+# Scoreboard
+scoreboard:
+  enabled: true
+  title: "&e&lBEDWARS"
+  update-interval-ticks: 20
+
+# Loja - preços padrão (em itens do gerador)
+shop:
+  blocks:
+    wool: IRON:4
+    hardwood: IRON:4
+    end-stone: IRON:12
+    ladder: IRON:4
+    glass: IRON:12
+    obsidian: EMERALD:4
+  armor:
+    chain: IRON:40
+    iron: GOLD:12
+    diamond: EMERALD:6
+  tools:
+    shears: IRON:20
+    pickaxe-wood: IRON:10
+    pickaxe-iron: GOLD:10
+    pickaxe-diamond: EMERALD:6
+    axe-wood: IRON:10
+    axe-iron: GOLD:10
+    axe-diamond: EMERALD:6
+  weapons:
+    stick: GOLD:5
+    sword-iron: GOLD:10
+    sword-diamond: EMERALD:4
+    bow: GOLD:12
+    arrows: GOLD:2
+    crossbow: EMERALD:12
+  potions:
+    speed: EMERALD:1
+    jump: EMERALD:1
+    invisibility: EMERALD:2
+  utility:
+    golden-apple: GOLD:3
+    bridge-egg: EMERALD:2
+    fireball: IRON:40
+    tnt: GOLD:8
+    ender-pearl: EMERALD:4
+    water-bucket: GOLD:3
+    sponge: GOLD:6
+
+# Upgrades de time (níveis máximos e custos: nível -> material:quantidade)
+team-upgrades:
+  sharpness-max: 2
+  protection-max: 4
+  haste-max: 2
+  forge-max: 4
+  heal-pool: true
+  trap-max: 3
+  costs:
+    sharpness-1: GOLD:4
+    sharpness-2: GOLD:8
+    protection-1: IRON:4
+    protection-2: IRON:8
+    protection-3: IRON:12
+    protection-4: IRON:16
+    haste-1: GOLD:2
+    haste-2: GOLD:4
+
+# Passe de batalha
+pass:
+  max-level: 50            # Nível máximo do passe (não sobe mais)
+  xp-per-game: 50           # XP por jogar uma partida
+  xp-per-kill: 25           # XP por kill normal
+  xp-per-final-kill: 40     # XP por final kill
+  xp-per-win: 150           # XP bônus se vencer
+  xp-per-level-base: 200    # XP base por nível
+  xp-per-level-multiplier: 50 # XP extra por nível (escala)

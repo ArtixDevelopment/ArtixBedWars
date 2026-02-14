@@ -1,0 +1,68 @@
+# Mensagens do BedWars (use & para cores)
+
+prefix: "&8[&cBedWars&8] &r"
+no-permission: "&cVocê não tem permissão!"
+player-only: "&cEste comando é apenas para jogadores."
+
+# Arena
+arena-not-found: "&cArena não encontrada."
+arena-already-in-game: "&cVocê já está em uma partida."
+arena-join: "&aVocê entrou na arena &e%arena%&a!"
+arena-full: "&cA arena está cheia."
+arena-already-started: "&cA partida já começou."
+arena-leave: "&cVocê saiu da partida."
+
+# Game
+game-starting: "&eA partida começará em &c%time% &esegundos!"
+game-start: "&a&lA partida começou! Destrua as camas e elimine os inimigos!"
+game-bed-destroyed: "&cA cama do time %team% foi destruída!"
+game-bed-destroyed-by: "&cA cama do time %team% foi destruída por %player%!"
+game-eliminated: "&c%player% foi eliminado!"
+game-team-eliminated: "&c&lO time %team% foi eliminado!"
+game-victory: "&a&lVITÓRIA! O time %team% venceu!"
+game-defeat: "&c&lVOCÊS PERDERAM! O time %team% venceu!"
+game-waiting: "&eAguardando jogadores... (&a%current%&e/&a%max%&e)"
+
+# Respawn
+respawn: "&eVocê renascerá em &c%time% &esegundos!"
+respawn-now: "&aRenasce agora!"
+
+# Shop
+shop-title: "&8Loja - %category%"
+shop-cannot-afford: "&cVocê não tem recursos suficientes!"
+shop-purchase: "&aCompra realizada!"
+
+# Generator
+generator-upgrade: "&aGerador de %type% melhorado para nível %level%!"
+
+# Commands
+cmd-usage: "&e/bw join <arena> - Entrar na arena\n&e/bw leave - Sair da partida\n&e/bw list - Listar arenas\n&e/bw start [arena] - Iniciar (admin)\n&e/bw create <nome> - Criar arena (admin)\n&e/bw setlobby - Definir lobby (admin)"
+
+# Sala privada (/sala) - requer permissão artix.bedwars.salaprivada
+sala-usage: "&e/sala criar [arena] - Criar sala\n&e/sala entrar <codigo> - Entrar\n&e/sala sair - Sair\n&e/sala iniciar [arena] - Iniciar (host)\n&e/sala listar - Ver jogadores\n&e/sala fechar - Fechar (host)\n&e/sala codigo - Ver código"
+sala-created: "&aSala criada! Código: &e&l%code% &7- Compartilhe para outros entrarem."
+sala-enter: "&aVocê entrou na sala &e%code%&a!"
+sala-enter-fail: "&cSala não encontrada ou cheia."
+sala-usage-enter: "&eUso: /sala entrar <codigo>"
+sala-left: "&cVocê saiu da sala."
+sala-not-in-room: "&cVocê não está em nenhuma sala."
+sala-only-host: "&cApenas o dono da sala pode fazer isso."
+sala-started: "&aPartida iniciada!"
+sala-closed: "&cSala fechada."
+sala-code: "&eCódigo da sala: &a%code%"
+sala-list-header: "&eJogadores na sala: "
+sala-already-in-room: "&cVocê já está em uma sala. Use /sala sair."
+sala-already-in-game: "&cVocê já está em uma partida."
+sala-set-arena: "&cDefina a arena: /sala criar <arena> ou /sala iniciar <arena>"
+
+# Passe de batalha
+pass-title: "&bPasse de Batalha"
+pass-level-up: "&bPasse &7> &aVocê subiu para o nível &e%level%&a!"
+pass-level: "&fNível: &a%level%"
+pass-xp: "&fXP: &a%current%&7/&a%required%"
+pass-track-free: "&fTrilha: &aGrátis"
+pass-track-premium: "&fTrilha: &6Premium"
+pass-season: "&7(%season%)"
+pass-admin-season-set: "&aTemporada definida para ID %id% e nome '%name%'."
+pass-admin-usage: "&e/passe admin setseason <id> [nome]"
+pass-mission-complete: "&bMissão &7> &a%name% concluída! +%xp% XP"
